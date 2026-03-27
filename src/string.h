@@ -35,6 +35,8 @@ typedef struct{
   str_free : funcion que libera la memoria de char* data, y vuelve el String invalido (data = NULL, cap = 0, len = 0)
 
   str_reserve : sirve para reservar mas memoria en char *data y aumentar la capacidad, nunca reduce la capacidad.
+
+  str_compare : sirve para compara 2 cadenas y saber si son iguales, si son iguales retorna diferente de 0.
 */
 String str_init(int cap); 
 String str_input();  
@@ -44,5 +46,5 @@ void str_push(String *s, char c);
 void str_clear(String *s); 
 void str_free(String *s); 
 void str_reserve(String *s, int new_superior_cap); 
-
+int str_compare(String a, String b);
 #endif
